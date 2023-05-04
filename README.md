@@ -6,7 +6,7 @@
 
 You are hired as a system manager at the UCSC dining hall. Your first job is to implement `dining.c`, a program that works as a dining hall reception.
 
-`dining_t* dining_init(int capacity)` is a function that creates `dining_t` that represents the state of a dining hall. It takes an integer `capacity` that determines how many students can enter the dining hall at a time. A student cannot enter the dining hall if there are `capacity` students inside.
+`dining_t* dining_init(int capacity)` is a function that creates `dining_t` that represents the state of a dining hall. It takes an integer `capacity` that determines how many students can enter the dining hall at a time. A student cannot enter the dining hall if there are `capacity` students inside. Assume that `capacity` is nonnegative (`capacity >= 0`).
 
 `void dining_student_enter(dining_t* dining)` is called when a student at the reception wants to enter the dining hall. If there is a room in the dining hall, this function returns. If students cannot enter the dining hall, this function blocks until it becomes possible to enter.
 
