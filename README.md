@@ -80,6 +80,10 @@ In this example, student 1 enters the dining hall with 3 seats. Next, the cleani
 - All source files must be formatted with clang-format.
   - If you prefer a different coding style, you may modify `.clang-format`.
 
+## Testing
+
+`example1.c` and `example2.c` are provided to test your `dining.c`. Those programs simulate the scenarios described in the "example" section above, and print the events in order. 
+
 ## Extra Credit (20 points): Keep the Dining Clean
 
 > **Note**
