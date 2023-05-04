@@ -83,7 +83,7 @@ In this example, student 1 enters the dining hall with 3 seats. Next, the cleani
 
 ## Testing
 
-`example1.c` and `example2.c` are provided to test your `dining.c`. Those programs simulate the scenarios described in the "example" section above, and print the events in order. 
+`example1.c` and `example2.c` are provided to test your `dining.c`. These programs simulate the scenarios described in the "example" section above, and print the events in order. 
 
 ## Extra Credit (20 points): Keep the Dining Clean
 
