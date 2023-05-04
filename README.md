@@ -85,7 +85,7 @@ In this example, student 1 enters the dining hall with 3 seats. Next, the cleani
 > **Note**
 > This part of the assignment is optional extra credit. The required part is worth 100 points, and extra credit is worth 20 points, allowing you to earn 120/100 points in this project.
 
-Your program is introduced to all UCSC dining halls. Shortly after installation, we received a complaint from the cleaning service provider.
+Your program was introduced to all UCSC dining halls. Shortly after installation, you received a complaint from the cleaning service provider.
 
 The cleaning service provider complained that it could not start cleaning when the dining hall was busy. Because students are allowed to enter the dining hall even if the cleaning service provider is waiting, if new students constantly visit the dining hall, the cleaning service provider has to wait a long time.
 
