@@ -23,7 +23,7 @@ Sometimes, the cleaning service provider comes in to clean the dining hall and c
 
 `void dining_destroy(dining_t** dining_ptr)` is called to destroy the dining hall. You may assume that this function is called when there is no student and no ongoing cleaning.
 
-Modify `mr.c` to complete those functions.
+Modify `dining.c` to complete those functions.
 
 ## Examples
 
@@ -82,7 +82,7 @@ In this example, student 1 enters the dining hall with 3 seats. Next, the cleani
 - `dining.c` is used as a library and must not have `main`.
 - Your code must not cause segmentation faults.
 - Your code must not leak memory. Use valgrind to check memory leaks.
-- Only modify `mr.c`. You may `#include` libraries or create helper functions.
+- Only modify `dining.c`. You may `#include` libraries or create helper functions.
 - All source files must be formatted with clang-format.
   - If you prefer a different coding style, you may modify `.clang-format`.
 
