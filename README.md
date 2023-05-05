@@ -1,8 +1,9 @@
 # Project 3: Slug Dining
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/10496155/236305367-f12fb2ad-40d1-42fe-9837-62027c137d60.PNG" width="500px">
+<img src="https://user-images.githubusercontent.com/10496155/236386973-9373f9cb-a9d0-4de5-8e7b-dc8c241ffb47.PNG" width="500px">
 </p>
+
 
 **GOAL**: This project will provide you with experience using synchronization mechanisms.
 
