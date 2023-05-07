@@ -17,7 +17,7 @@ You are hired as a system manager at the UCSC dining hall. Your first job is to 
 
 `void dining_student_leave(dining_t* dining)` is called when a student leaves the dining hall.
 
-Sometimes, the cleaning service provider comes in to clean the dining hall and calls `void dining_cleaning_enter(dining_t* dining)`. Because they use chemicals during the process, students cannot be in the dining hall while the cleaning is taking place. The function blocks until all students leave. Once the cleaning has begun, students cannot enter the dining hall.
+Sometimes, the cleaning service provider comes in to clean the dining hall and calls `void dining_cleaning_enter(dining_t* dining)`. Because they use chemicals during the process, students cannot be in the dining hall while the cleaning is taking place. The function blocks until all students leave. Once the cleaning has begun, students cannot enter the dining hall. Only one cleaning service provider can work in the dining hall at a time.
 
 `void dining_cleaning_leave(dining_t* dining)` is called when the cleaning is complete.
 
