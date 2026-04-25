@@ -100,3 +100,17 @@ Your program was introduced to all UCSC dining halls. Shortly after installation
 The cleaning service provider complained that it could not start cleaning when the dining hall was busy. Because students are allowed to enter the dining hall even if the cleaning service provider is waiting, if new students constantly visit the dining hall, the cleaning service provider has to wait a long time.
 
 Modify your code so the cleaning provider does not have to wait indefinitely. You may assume that students leave the dining hall after a reasonable time.
+
+## Grading and Testing Notes
+
+We will test your implementation with both visible and hidden test cases. 
+- All points will come from the autograder.
+
+If your code fails a hidden test, you are expected to debug and identify the issue on your own. Writing robust code that handles unexpected inputs is part of the assignment — in practice, you will never know all the ways your code will be tested. We strongly recommend writing your own test cases to thoroughly test your implementation.
+
+## Submission
+
+Submit your code to Gradescope. You can either:
+
+- **Upload individual files** — your submission must include at least `dining.c`, `dining.h`, and `Makefile`. Missing any of these will cause the autograder to fail.
+- **Submit the entire repository via GitHub** — all files will be included automatically.
